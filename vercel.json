@@ -1,0 +1,16 @@
+{
+    "rewrites": [
+        {
+            "source": "/api/:path*",
+            "destination": "https://daily-expense-tracker-delta.vercel.app/api/:path*"
+        },
+        {
+            "source": "/expenses",
+            "destination": "/index.html"
+        },
+        {
+            "source": "/settings",
+            "destination": "/index.html"
+        }
+    ]
+}
