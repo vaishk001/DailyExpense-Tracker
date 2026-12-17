@@ -1,0 +1,35 @@
+{
+  "name": "Expense",
+  "type": "object",
+  "properties": {
+    "amount": {
+      "type": "number",
+      "description": "Expense amount"
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "Food",
+        "Travel",
+        "Shopping",
+        "Bills",
+        "Others"
+      ],
+      "description": "Expense category"
+    },
+    "date": {
+      "type": "string",
+      "format": "date",
+      "description": "Date of expense"
+    },
+    "note": {
+      "type": "string",
+      "description": "Optional note about the expense"
+    }
+  },
+  "required": [
+    "amount",
+    "category",
+    "date"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Settings",
+  "type": "object",
+  "properties": {
+    "monthly_budget": {
+      "type": "number",
+      "description": "Monthly budget limit",
+      "default": 0
+    },
+    "dark_mode": {
+      "type": "boolean",
+      "description": "Dark mode preference",
+      "default": false
+    }
+  },
+  "required": []
+}
